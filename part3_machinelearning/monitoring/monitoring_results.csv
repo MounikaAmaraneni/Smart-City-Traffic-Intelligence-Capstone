@@ -1,0 +1,3 @@
+period,MAE,threshold,status
+Drift,750.0,476.17,ALERT - Requires investigation
+Normal,175.0,476.17,PASS - Normal

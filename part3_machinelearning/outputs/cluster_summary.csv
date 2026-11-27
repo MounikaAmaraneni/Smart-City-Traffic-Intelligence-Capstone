@@ -1,0 +1,7 @@
+cluster,records,dominant_hour,average_traffic,average_weather_severity,dominant_weather,weekend_percentage
+0,10861,4,863.5,0.32,Clear,34.76
+1,9151,14,5100.87,0.18,Clouds,27.88
+2,10389,10,4795.87,0.31,Clouds,22.79
+3,4669,3,1465.04,2.12,Rain,31.14
+4,8197,23,2510.95,0.21,Clouds,29.97
+5,4920,10,4830.88,2.09,Rain,22.26

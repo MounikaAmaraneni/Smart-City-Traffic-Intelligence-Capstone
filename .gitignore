@@ -1,0 +1,33 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+conda-meta/
+
+# Jupyter and VS Code
+.ipynb_checkpoints/
+.vscode/
+
+# Ignore old folders at repository root only
+/Report/
+/results/
+/obsolete/
+/models/
+/outputs/
+/data/
+/mlruns/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.db-shm
+*.db-wal
