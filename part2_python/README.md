@@ -55,11 +55,15 @@ python part2\_python/traffic\_app.py
 
 \- data/traffic\_features.csv -- Feature-engineered dataset.
 
-\- outputs/figures/ -- Three traffic visualisations.
+\- figures/ -- Three traffic visualisations.
 
 \- pipeline.log -- Data pipeline execution logs.
 
-\- Visualisation insights report -- Interpretations of the three charts.
+\- figures/Data Visualization Interpretation Part 2- Task 3.docx -- Interpretations of the three charts.
+
+
+
+* part2\_methodology\_and\_findings.pdf -- has all the key findings and insights for part2.
 
 
 
